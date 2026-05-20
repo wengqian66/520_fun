@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5201314 | 永远跟党走</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+
+    <header class="hero">
+      <nav class="topbar" aria-label="页面导航">
+        <a href="#matrix">5201314</a>
+        <a href="#cards">信念坐标</a>
+        <a href="#pledge">承诺</a>
+      </nav>
+
+      <section class="hero-inner" aria-labelledby="site-title">
+        <p class="date-chip">5月20日 · 心意有声</p>
+        <h1 id="site-title">5201314</h1>
+        <p class="hero-copy">不只是一串数字，更是跟党走的坚定承诺。</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="#matrix">点亮数字</a>
+          <a class="secondary-action" href="#pledge">查看誓言</a>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="matrix" class="number-stage" aria-labelledby="matrix-title">
+        <div class="section-heading">
+          <p>数字解码</p>
+          <h2 id="matrix-title">把 5201314 展开成一张信念地图</h2>
+        </div>
+
+        <div class="digit-rail" aria-label="5201314 的含义">
+          <button class="digit-tile active" type="button" data-index="0">
+            <span>5</span>
+            <strong>五个坚持</strong>
+          </button>
+          <button class="digit-tile" type="button" data-index="1">
+            <span>2</span>
+            <strong>两个都要</strong>
+          </button>
+          <button class="digit-tile" type="button" data-index="2">
+            <span>0</span>
+            <strong>零容忍</strong>
+          </button>
+          <button class="digit-tile" type="button" data-index="3">
+            <span>1</span>
+            <strong>一个原则</strong>
+          </button>
+          <button class="digit-tile" type="button" data-index="4">
+            <span>3</span>
+            <strong>三个代表</strong>
+          </button>
+          <button class="digit-tile" type="button" data-index="5">
+            <span>1</span>
+            <strong>一个共识</strong>
+          </button>
+          <button class="digit-tile" type="button" data-index="6">
+            <span>4</span>
+            <strong>四个意识</strong>
+          </button>
+        </div>
+
+        <article class="decode-panel" aria-live="polite">
+          <div class="decode-number" id="decode-number">5</div>
+          <div>
+            <p class="decode-kicker" id="decode-kicker">五个坚持</p>
+            <h3 id="decode-title">坚持和加强党的全面领导</h3>
+            <ul id="decode-list"></ul>
+          </div>
+        </article>
+      </section>
+
+      <section id="cards" class="cards-section" aria-labelledby="cards-title">
+        <div class="section-heading">
+          <p>信念坐标</p>
+          <h2 id="cards-title">七组关键词，组成 5201314 的精神路径</h2>
+        </div>
+
+        <div class="belief-grid">
+          <article class="belief-card">
+            <span>5</span>
+            <h3>5个坚持</h3>
+            <p>坚持和加强党的全面领导，坚持中国特色社会主义道路，坚持以人民为中心的发展思想，坚持深化改革开放，坚持发扬斗争精神。</p>
+          </article>
+          <article class="belief-card">
+            <span>2</span>
+            <h3>2个都要</h3>
+            <p>既要绿水青山，又要金山银山。</p>
+          </article>
+          <article class="belief-card">
+            <span>0</span>
+            <h3>0个零容忍</h3>
+            <p>对违法犯罪零容忍。</p>
+          </article>
+          <article class="belief-card">
+            <span>1</span>
+            <h3>1个原则</h3>
+            <p>坚持一个中国原则。</p>
+          </article>
+          <article class="belief-card">
+            <span>3</span>
+            <h3>3个代表</h3>
+            <p>代表中国先进生产力的发展要求，代表中国先进文化的前进方向，代表中国最广大人民的根本利益。</p>
+          </article>
+          <article class="belief-card">
+            <span>1</span>
+            <h3>1个共识</h3>
+            <p>九二共识。</p>
+          </article>
+          <article class="belief-card wide-card">
+            <span>4</span>
+            <h3>4个意识</h3>
+            <p>核心意识、政治意识、大局意识、看齐意识。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="pledge" class="pledge" aria-labelledby="pledge-title">
+        <div class="pledge-mark">5201314</div>
+        <h2 id="pledge-title">爱党、爱国、爱中华</h2>
+        <p>永远跟党走。</p>
+        <button class="pulse-button" type="button" id="pulse-button">再次点亮</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>5201314 · 一串数字，一份坚定承诺</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
